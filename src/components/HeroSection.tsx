@@ -1,3 +1,4 @@
+
 import { ArrowRight, Phone } from 'lucide-react';
 
 const HeroSection = () => {
@@ -14,7 +15,7 @@ const HeroSection = () => {
         <div className="max-w-4xl mx-auto text-center">
           <div className="mb-8 animate-fade-in">
             <img 
-              src="/lovable-uploads/6582cf12-6067-4565-8477-1ada5b4f50ef.png" 
+              src="/lovable-uploads/bb20dbd5-d956-4fb1-ba47-6ece7f5eb0b5.png" 
               alt="Authentic Physical Therapy Logo" 
               className="h-24 w-auto mx-auto mb-6"
             />
