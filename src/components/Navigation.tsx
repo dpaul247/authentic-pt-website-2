@@ -31,7 +31,7 @@ const Navigation = () => {
           {/* Logo */}
           <div className="flex items-center space-x-3">
             <img 
-              src="/lovable-uploads/28c57be4-8535-462e-a90a-5b7f9577d7b7.png" 
+              src="/lovable-uploads/c6e3d220-a31e-401a-b22d-e9ebd314c0f2.png" 
               alt="Authentic Physical Therapy Logo" 
               className="h-12 w-auto"
             />
