@@ -1,4 +1,3 @@
-
 import { ArrowRight, Phone } from 'lucide-react';
 
 const HeroSection = () => {
@@ -34,7 +33,7 @@ const HeroSection = () => {
             <p className="text-lg text-gray-600 leading-relaxed max-w-3xl mx-auto">
               At Authentic Physical Therapy, we believe your active lifestyle shouldn't be put on hold. 
               Whether you're dealing with chronic pain, recovering from surgery, or getting back on your feet after an injury, 
-              our mission is simple: to get you back to your active lifestyle as quickly and safely as possible.
+              our mission is simple: to get you back to your active lifestyle as quickly and safely as we can.
             </p>
           </div>
 
