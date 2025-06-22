@@ -1,5 +1,4 @@
-
-import { Bone, Shield2, Stethoscope, Car, Briefcase, Users } from 'lucide-react';
+import { Bone, Shield, Stethoscope, Car, Briefcase, Users } from 'lucide-react';
 
 const ServicesSection = () => {
   const services = [
@@ -9,7 +8,7 @@ const ServicesSection = () => {
       description: "From joint pain to mobility issues - comprehensive care for bone and muscle conditions"
     },
     {
-      icon: Shield2,
+      icon: Shield,
       title: "Chronic Pain Management",
       description: "Long-term solutions for lasting relief from persistent pain conditions"
     },
